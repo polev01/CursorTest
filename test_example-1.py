@@ -1,9 +1,17 @@
 def polev(a,b):
-  a = 1
-  b = 2
+
   return a + b
 
 #my comment
 
-result = polev(5,5)
+def get_int_input(prompt):
+    while True:
+        try:
+            return int(input(prompt))
+        except ValueError:
+            print("Ошибка! Введите целое число.")
+
+a = get_int_input("Enter a: ")
+b = get_int_input("Enter b: ")
+result = polev(a, b)
 print(result)
